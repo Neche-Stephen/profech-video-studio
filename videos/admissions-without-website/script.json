@@ -1,0 +1,21 @@
+{
+  "id": "admissions-without-website",
+  "topic": "Why schools lose admissions without a proper website",
+  "template": "pain-point",
+  "status": "in-review",
+  "audioMode": "music-only",
+  "musicTrack": null,
+  "callToAction": "whatsapp",
+  "targetSeconds": 18,
+  "content": {
+    "hook": "Parents are *Googling* your school right now.",
+    "pains": [
+      "They find *nothing*, or an old Facebook page",
+      "Admission forms still on *paper*",
+      "Fees and calendar sent by *WhatsApp broadcast*"
+    ],
+    "solution": "A school website that *wins admissions* for you",
+    "proofLine": "Live in as little as 2 weeks"
+  },
+  "reviewNotes": []
+}

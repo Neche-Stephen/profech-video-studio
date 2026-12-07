@@ -1,0 +1,22 @@
+{
+  "id": "admissions-season-promo",
+  "topic": "Get your website ready before admissions season",
+  "template": "seasonal-promo",
+  "status": "in-review",
+  "audioMode": "music-only",
+  "musicTrack": null,
+  "callToAction": "whatsapp",
+  "targetSeconds": 16,
+  "content": {
+    "occasion": "Admissions season",
+    "headline": "Is your school *ready* for new parents this term?",
+    "offer": "Website + online admission form",
+    "deadline": "2027-01-15",
+    "points": [
+      "Mobile-friendly design",
+      "Fast delivery",
+      "Easy for parents to find you"
+    ]
+  },
+  "reviewNotes": []
+}

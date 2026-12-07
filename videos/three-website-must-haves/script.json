@@ -1,0 +1,28 @@
+{
+  "id": "three-website-must-haves",
+  "topic": "3 things every private school website needs",
+  "template": "tips-stats",
+  "status": "in-review",
+  "audioMode": "music-only",
+  "musicTrack": null,
+  "callToAction": "demo",
+  "targetSeconds": 20,
+  "content": {
+    "title": "3 things every *private school* website needs",
+    "items": [
+      {
+        "big": "01",
+        "text": "An *online admission form* parents can fill on their phone"
+      },
+      {
+        "big": "02",
+        "text": "Real *photos* of your classrooms, labs and events"
+      },
+      {
+        "big": "03",
+        "text": "Clear *fees, calendar and contact* details"
+      }
+    ]
+  },
+  "reviewNotes": []
+}

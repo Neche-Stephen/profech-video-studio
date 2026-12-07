@@ -1,0 +1,23 @@
+{
+  "id": "website-myths",
+  "topic": "Myths proprietors believe about school websites",
+  "template": "myth-fact",
+  "status": "in-review",
+  "audioMode": "music-only",
+  "musicTrack": null,
+  "callToAction": "call",
+  "targetSeconds": 20,
+  "content": {
+    "pairs": [
+      {
+        "myth": "Parents don't check school websites",
+        "fact": "Most parents search online *before* they visit a school."
+      },
+      {
+        "myth": "Our Facebook page is enough",
+        "fact": "A website looks *established*, and you own it."
+      }
+    ]
+  },
+  "reviewNotes": []
+}

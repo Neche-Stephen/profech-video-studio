@@ -1,0 +1,27 @@
+{
+  "_comment": "Brand Kit. PLACEHOLDER values are marked TODO. Replace colours, logo and fonts with the real Profech Schools IT ones.",
+  "name": "Profech Schools IT",
+  "tagline": "Websites that win admissions",
+  "colors": {
+    "primary": "#0B2545",
+    "secondary": "#13315C",
+    "accent": "#F4B400",
+    "success": "#1FA34A",
+    "danger": "#E5484D",
+    "light": "#F5F7FA",
+    "text": "#FFFFFF",
+    "textDark": "#0B2545"
+  },
+  "fonts": {
+    "heading": { "family": "Poppins", "file": "brand/fonts/Poppins-ExtraBold.ttf", "weight": "800" },
+    "subheading": { "family": "Poppins", "file": "brand/fonts/Poppins-SemiBold.ttf", "weight": "600" },
+    "body": { "family": "Poppins", "file": "brand/fonts/Poppins-Regular.ttf", "weight": "400" }
+  },
+  "logo": "brand/logo.svg",
+  "callsToAction": {
+    "whatsapp": { "label": "Chat with us on WhatsApp", "value": "TODO: +234 800 000 0000" },
+    "website": { "label": "Visit our website", "value": "TODO: profechschools.com" },
+    "demo": { "label": "Book a free demo", "value": "TODO: profechschools.com/demo" },
+    "call": { "label": "Call us today", "value": "TODO: +234 800 000 0000" }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "profech-video-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Short social videos for Profech Schools IT, made with Remotion and Claude Code",
+  "type": "module",
+  "scripts": {
+    "studio": "tsx scripts/index-videos.ts && remotion studio src/index.ts",
+    "index": "tsx scripts/index-videos.ts",
+    "validate": "tsx scripts/validate.ts",
+    "render": "tsx scripts/render.ts",
+    "record": "tsx scripts/record-portfolio.ts",
+    "voiceover": "tsx scripts/voiceover.ts",
+    "captions": "tsx scripts/captions.ts",
+    "upload": "tsx scripts/upload-drive.ts",
+    "status": "tsx scripts/status.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.549",
+    "@remotion/captions": "^4.0.549",
+    "@remotion/cli": "^4.0.549",
+    "@remotion/fonts": "^4.0.549",
+    "@remotion/install-whisper-cpp": "^4.0.549",
+    "@remotion/media-utils": "^4.0.549",
+    "@remotion/openai-whisper": "^4.0.549",
+    "@remotion/renderer": "^4.0.549",
+    "@remotion/zod-types": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "playwright": "^1.63.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
